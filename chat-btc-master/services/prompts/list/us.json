@@ -1,0 +1,87 @@
+[
+  {
+    "title": "Price",
+    "value": "Price",
+    "autoComplete": [
+      "of Bitcoin",
+      "of Ethereum",
+      "of Solana",
+      "of Bitcoin in BRL"
+    ]
+  },
+  {
+    "title": "MarketCap",
+    "value": "marketcap",
+    "autoComplete": [
+      "top 10 coins",
+      "top 5 coins"
+    ]
+  },
+  {
+    "title": "Information",
+    "value": "information",
+    "autoComplete": [
+      "about Bitcoin including market data",
+      "about Ethereum including market data",
+      "about Solana including market data",
+      "about Bitcoin in BRL"
+    ]
+  },
+  {
+    "title": "Trending",
+    "value": "Trending",
+    "autoComplete": [
+      "coins today",
+      "coins yesterday",
+      "coins this week",
+      "coins this month",
+      "coins this year"
+    ]
+  },
+  {
+    "title": "Bitcoin",
+    "value": "bitcoin",
+    "autoComplete": [
+      "all time high price",
+      "all time high price in BRL"
+    ]
+  },
+  {
+    "title": "Top",
+    "value": "top",
+    "autoComplete": [
+      "NFT collection market data",
+      "DEX pools on Solana?"
+    ]
+  },
+  {
+    "title": "ATH",
+    "value": "ath",
+    "autoComplete": [
+      "of Bitcoin",
+      "of Ethereum",
+      "of Solana",
+      "of Bitcoin in BRL"
+    ]
+  },
+  {
+    "title": "Code",
+    "value": "Code"
+  },
+  {
+    "title": "P2P (Soon)",
+    "value": "p2p"
+  },
+  {
+    "title": "Wallet (Soon)",
+    "value": "wallet"
+  },
+  {
+    "title": "About",
+    "value": "about"
+  },
+  {
+    "title": "Less",
+    "value": "Less"
+  }
+]
